@@ -1,0 +1,74 @@
+{
+  "id": "identity-mismatch",
+  "title": "Identity mismatch",
+  "description": "Name and date of birth on the passport do not match the profile; proof of address shows another postcode.",
+  "expected": "REFER",
+  "data": {
+    "customer": {
+      "fullName": "Benedict Mockridge",
+      "dateOfBirth": "1985-09-02",
+      "nationality": "GB",
+      "email": "b.mockridge@example.com",
+      "phone": "+44 7700 900123",
+      "customerType": "INDIVIDUAL"
+    },
+    "identity": {
+      "documentType": "PASSPORT",
+      "documentNumber": "SYN000222",
+      "issuingCountry": "GB",
+      "expiryDate": "2031-06-30",
+      "nameOnDocument": "Benedikt Mokridge",
+      "dateOfBirthOnDocument": "1985-02-09"
+    },
+    "address": {
+      "line1": "12 Sample Street",
+      "city": "Exampleton",
+      "postcode": "EX1 2AB",
+      "country": "GB",
+      "residentSince": "2019-03-01"
+    },
+    "employment": {
+      "status": "EMPLOYED",
+      "employerName": "Fictional Widgets Ltd",
+      "occupation": "Software Engineer",
+      "annualIncome": 68000
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "type": "PASSPORT",
+        "fileName": "passport_scan.pdf",
+        "issuedDate": "2021-06-30",
+        "expiryDate": "2031-06-30",
+        "verified": true,
+        "extractedName": "Benedikt Mokridge"
+      },
+      {
+        "id": "doc-2",
+        "type": "PROOF_OF_ADDRESS",
+        "fileName": "utility_bill_nov.pdf",
+        "issuedDate": "2026-11-05",
+        "verified": true,
+        "extractedName": "Benedict Mockridge",
+        "extractedAddress": "99 Other Road, Elsewhere ZZ9 9ZZ"
+      },
+      {
+        "id": "doc-3",
+        "type": "PAYSLIP",
+        "fileName": "payslip_oct.pdf",
+        "issuedDate": "2026-10-31",
+        "verified": true,
+        "extractedName": "Benedict Mockridge"
+      }
+    ],
+    "riskIndicators": {
+      "pepMatch": false,
+      "sanctionsMatch": false,
+      "adverseMedia": false,
+      "highRiskCountry": false,
+      "cashIntensiveBusiness": false,
+      "expectedMonthlyVolume": 3000,
+      "sourceOfFunds": "Salary"
+    }
+  }
+}

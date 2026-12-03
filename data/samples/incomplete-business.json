@@ -1,0 +1,66 @@
+{
+  "id": "incomplete-business",
+  "title": "Incomplete business application",
+  "description": "Cash-intensive sole trader: missing bank statement and company registration, stale unverified proof of address.",
+  "expected": "REFER",
+  "data": {
+    "customer": {
+      "fullName": "Carla Placeholder",
+      "dateOfBirth": "1978-01-20",
+      "nationality": "GB",
+      "email": "carla@placeholder-trading.example",
+      "phone": "+44 7700 900123",
+      "customerType": "BUSINESS"
+    },
+    "identity": {
+      "documentType": "NATIONAL_ID",
+      "documentNumber": "SYN-ID-333",
+      "issuingCountry": "GB",
+      "expiryDate": "2029-01-01",
+      "nameOnDocument": "Carla Placeholder",
+      "dateOfBirthOnDocument": "1978-01-20"
+    },
+    "address": {
+      "line1": "12 Sample Street",
+      "city": "Exampleton",
+      "postcode": "EX1 2AB",
+      "country": "GB",
+      "residentSince": "2019-03-01"
+    },
+    "employment": {
+      "status": "SELF_EMPLOYED",
+      "occupation": "Director",
+      "annualIncome": 40000,
+      "companyName": "Placeholder Trading Ltd",
+      "industry": "Convenience retail"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "type": "NATIONAL_ID",
+        "fileName": "national_id.png",
+        "expiryDate": "2029-01-01",
+        "verified": true,
+        "extractedName": "Carla Placeholder"
+      },
+      {
+        "id": "doc-2",
+        "type": "PROOF_OF_ADDRESS",
+        "fileName": "council_tax_2025.pdf",
+        "issuedDate": "2025-04-01",
+        "verified": false,
+        "extractedName": "Carla Placeholder",
+        "extractedAddress": "12 Sample Street, Exampleton EX1 2AB"
+      }
+    ],
+    "riskIndicators": {
+      "pepMatch": false,
+      "sanctionsMatch": false,
+      "adverseMedia": false,
+      "highRiskCountry": false,
+      "cashIntensiveBusiness": true,
+      "expectedMonthlyVolume": 25000,
+      "sourceOfFunds": "Business takings"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "clean-individual",
+  "title": "Clean retail customer",
+  "description": "Employed individual, complete verified documents, no risk flags.",
+  "expected": "APPROVE",
+  "data": {
+    "customer": {
+      "fullName": "Alice Testwell",
+      "dateOfBirth": "1990-04-12",
+      "nationality": "GB",
+      "email": "alice.testwell@example.com",
+      "phone": "+44 7700 900123",
+      "customerType": "INDIVIDUAL"
+    },
+    "identity": {
+      "documentType": "PASSPORT",
+      "documentNumber": "SYN000111",
+      "issuingCountry": "GB",
+      "expiryDate": "2031-06-30",
+      "nameOnDocument": "Alice Testwell",
+      "dateOfBirthOnDocument": "1990-04-12"
+    },
+    "address": {
+      "line1": "12 Sample Street",
+      "city": "Exampleton",
+      "postcode": "EX1 2AB",
+      "country": "GB",
+      "residentSince": "2019-03-01"
+    },
+    "employment": {
+      "status": "EMPLOYED",
+      "employerName": "Fictional Widgets Ltd",
+      "occupation": "Software Engineer",
+      "annualIncome": 68000
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "type": "PASSPORT",
+        "fileName": "passport_scan.pdf",
+        "issuedDate": "2021-06-30",
+        "expiryDate": "2031-06-30",
+        "verified": true,
+        "extractedName": "Alice Testwell"
+      },
+      {
+        "id": "doc-2",
+        "type": "PROOF_OF_ADDRESS",
+        "fileName": "utility_bill_nov.pdf",
+        "issuedDate": "2026-11-05",
+        "verified": true,
+        "extractedName": "Alice Testwell",
+        "extractedAddress": "12 Sample Street, Exampleton EX1 2AB"
+      },
+      {
+        "id": "doc-3",
+        "type": "PAYSLIP",
+        "fileName": "payslip_oct.pdf",
+        "issuedDate": "2026-10-31",
+        "verified": true,
+        "extractedName": "Alice Testwell"
+      }
+    ],
+    "riskIndicators": {
+      "pepMatch": false,
+      "sanctionsMatch": false,
+      "adverseMedia": false,
+      "highRiskCountry": false,
+      "cashIntensiveBusiness": false,
+      "expectedMonthlyVolume": 3000,
+      "sourceOfFunds": "Salary"
+    }
+  }
+}
