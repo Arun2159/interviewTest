@@ -1,0 +1,16 @@
+{
+  "name": "onboarding-case-reviewer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Multi-agent onboarding case reviewer (synthetic data only)",
+  "workspaces": ["shared", "server", "web"],
+  "scripts": {
+    "dev": "npm run dev -w server & npm run dev -w web",
+    "db:migrate": "npm run db:migrate -w server",
+    "db:seed": "npm run db:seed -w server",
+    "typecheck": "npm run typecheck -w shared && npm run typecheck -w server && npm run typecheck -w web",
+    "test": "npm test -w server",
+    "build": "npm run build -w web"
+  },
+  "engines": { "node": ">=20" }
+}
